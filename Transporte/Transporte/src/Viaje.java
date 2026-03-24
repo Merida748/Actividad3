@@ -18,11 +18,25 @@ public class Viaje {
         this.montoViaje = montoViaje;
     }
 
+    // GETTERS
     public String getCiudadDestino() {
         return ciudadDestino;
     }
 
+    public String getDireccion() {
+        return direccion;
+    }
+
+    public String getFechaViaje() {
+        return fechaViaje;
+    }
+
     public double getMontoViaje() {
         return montoViaje;
+    }
+
+    // SETTER útil
+    public void setMontoViaje(double montoViaje) {
+        this.montoViaje = montoViaje;
     }
 }

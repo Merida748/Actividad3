@@ -16,11 +16,33 @@ public class App {
 
         c1.agregarSintoma("Fiebre");
         c1.agregarSintoma("Dolor de cabeza");
-
         c1.agregarDiagnostico("Gripe");
 
         p1.agregarConsulta(c1);
 
-        System.out.println("Edad del paciente: " + p1.calcularEdad());
+        System.out.println("Paciente: " + p1.getNombre());
+        System.out.println("Edad: " + p1.calcularEdad());
+
+        for (Consulta c : p1.getConsultas()) {
+            System.out.println("Fecha consulta: " + c.getFecha());
+
+            for (String s : c.getSintomas()) {
+                System.out.println("Sintoma: " + s);
+            }
+
+            for (String d : c.getDiagnosticos()) {
+                System.out.println("Diagnostico: " + d);
+            }
+
+            for (String m : c.getReceta().getMedicamentos()) {
+                System.out.println("Medicamento: " + m);
+            }
+
+            for (String r : c.getReceta().getRecomendaciones()) {
+                System.out.println("Recomendacion: " + r);
+            }
+
+            System.out.println("----------------------");
+        }
     }
 }

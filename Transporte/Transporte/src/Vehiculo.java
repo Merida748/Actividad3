@@ -27,12 +27,16 @@ public class Vehiculo {
         viajes.remove(v);
     }
 
-    public void mostrarViajes() {
+    // GETTERS
+    public String getMarca() {
+        return marca;
+    }
 
-        for (Viaje v : viajes) {
-            System.out.println("Destino: " + v.getCiudadDestino());
-            System.out.println("Monto: " + v.getMontoViaje());
-            System.out.println("-------------------");
-        }
+    public double getCargaMaxima() {
+        return cargaMaxima;
+    }
+
+    public ArrayList<Viaje> getViajes() {
+        return viajes;
     }
 }

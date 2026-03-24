@@ -6,7 +6,6 @@ public class Receta {
     private ArrayList<String> recomendaciones;
 
     public Receta() {
-
         medicamentos = new ArrayList<>();
         recomendaciones = new ArrayList<>();
     }
@@ -17,5 +16,14 @@ public class Receta {
 
     public void agregarRecomendacion(String r) {
         recomendaciones.add(r);
+    }
+
+    // GETTERS
+    public ArrayList<String> getMedicamentos() {
+        return medicamentos;
+    }
+
+    public ArrayList<String> getRecomendaciones() {
+        return recomendaciones;
     }
 }

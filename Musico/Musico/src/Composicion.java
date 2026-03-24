@@ -11,8 +11,8 @@ public class Composicion {
 
     private ArrayList<SolicitudInterpretacion> solicitudes;
 
-    public Composicion(String titulo, int minutos, int segundos, String genero,
-                       String fechaRegistro, String fechaEstreno) {
+    public Composicion(String titulo, int minutos, int segundos,
+                       String genero, String fechaRegistro, String fechaEstreno) {
 
         this.titulo = titulo;
         this.minutos = minutos;
@@ -24,15 +24,20 @@ public class Composicion {
         solicitudes = new ArrayList<>();
     }
 
-    public void agregarSolicitud(SolicitudInterpretacion s) {
-        solicitudes.add(s);
+   
+    public String getTitulo() {
+        return titulo;
     }
 
-    public void mostrarSolicitudes() {
-        for (SolicitudInterpretacion s : solicitudes) {
-            System.out.println("Interprete: " + s.getNombreInterprete());
-            System.out.println("Compania: " + s.getCompania());
-            System.out.println("--------------------");
-        }
+    public String getGenero() {
+        return genero;
+    }
+
+    public ArrayList<SolicitudInterpretacion> getSolicitudes() {
+        return solicitudes;
+    }
+
+    public void agregarSolicitud(SolicitudInterpretacion s) {
+        solicitudes.add(s);
     }
 }

@@ -22,12 +22,16 @@ public class Paciente {
     }
 
     public int calcularEdad() {
-
         LocalDate nacimiento = LocalDate.parse(fechaNacimiento);
-        LocalDate hoy = LocalDate.now();
+        return Period.between(nacimiento, LocalDate.now()).getYears();
+    }
 
-        Period edad = Period.between(nacimiento, hoy);
+    // GETTERS
+    public String getNombre() {
+        return nombre;
+    }
 
-        return edad.getYears();
+    public ArrayList<Consulta> getConsultas() {
+        return consultas;
     }
 }
